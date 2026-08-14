@@ -20,7 +20,7 @@ brew install meyer-pidiache/sortcrab/sortcrab
 
 **Option 2 — Cargo**
 ```bash
-cargo install sortcrab
+cargo install sortcrab --locked
 ```
 
 **Option 3 — Direct download** (auto-detects OS and architecture)
@@ -48,7 +48,7 @@ Flags:
 ```bash
 git clone https://github.com/meyer-pidiache/sortcrab.git
 cd sortcrab
-cargo install --path .
+cargo install --path . --locked
 ```
 
 **Shell completions**
