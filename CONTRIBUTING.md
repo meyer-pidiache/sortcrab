@@ -116,6 +116,12 @@ pre-filled when you open a pull request on GitHub.
 | `enhancement` | New feature or improvement |
 | `type:refactor` | Code change that neither fixes a bug nor adds a feature |
 
+## Security scanning
+
+Strix AI security scans run on manual dispatch against a deployed OmniRoute
+endpoint (diff or full scope). See [docs/security-scanning.md](docs/security-scanning.md)
+for the required repository variables/secrets, scan scopes and result semantics.
+
 ## What to work on
 
 Check the issue tracker for open bugs and feature requests. If you find something
