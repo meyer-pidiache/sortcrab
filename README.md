@@ -148,11 +148,6 @@ you can edit any value or add new extensions directly in the file. Extensions no
 listed in the file still get their built-in classification thanks to the
 merge-at-load behaviour.
 
-## Security scanning
-
-Security checks run via manual Strix scans against a deployed OmniRoute endpoint.
-See [docs/security-scanning.md](docs/security-scanning.md) for setup and usage.
-
 ## License
 
 sortcrab is distributed under the PolyForm Noncommercial License 1.0.0. See

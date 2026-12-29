@@ -32,8 +32,6 @@ jobs:
       - uses: taiki-e/install-action@cargo-llvm-cov
       - name: Generate coverage report
         run: cargo llvm-cov --all-features --lcov --output-path lcov.info
-      - name: Convert LCOV to SonarQube generic coverage XML
-        run: python3 .github/scripts/lcov_to_sonarqube.py
       - name: Get project version
         id: version
         run: echo "VERSION=$(grep '^version =' Cargo.toml | head -1 | cut -d'"' -f2)" >> $GITHUB_OUTPUT
